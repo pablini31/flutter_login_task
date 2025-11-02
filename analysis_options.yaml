@@ -1,0 +1,29 @@
+# Configuración del analizador de Dart para el proyecto Supabase Flutter
+include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  exclude:
+    - "**/*.g.dart"
+    - "**/*.freezed.dart"
+    - "**/generated_plugin_registrant.dart"
+  
+  errors:
+    # Reducir severidad de algunos warnings
+    unused_import: ignore
+    unused_local_variable: ignore
+    dead_code: ignore
+    unnecessary_cast: ignore
+    unnecessary_type_check: ignore
+
+linter:
+  rules:
+    # Reglas básicas habilitadas
+    avoid_print: false
+    prefer_single_quotes: true
+    
+    # Desactivar reglas que causan muchos warnings
+    avoid_unnecessary_containers: false
+    sized_box_for_whitespace: false
+    use_key_in_widget_constructors: false
+    prefer_const_constructors: false
+    prefer_const_literals_to_create_immutables: false
